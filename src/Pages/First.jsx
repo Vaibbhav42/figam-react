@@ -10,24 +10,20 @@ const First = ({ theme, onThemeChange }) => {
 
   return (
     <div
-      className="d-flex flex-column flex-lg-row"
+      className="page-shell"
       style={{
         background: isDark ? "#0f172a" : "#f7f8fc",
-        height: "100vh",
-        overflow: "hidden",
         color: isDark ? "#f9fafb" : "#111827",
       }}
     >
       <Sidebar theme={theme} onThemeChange={onThemeChange} />
 
-      <div className="flex-grow-1 p-3 p-lg-4 d-flex flex-column" style={{ height: "100vh", overflow: "hidden" }}>
+      <div className="page-content">
         <Navbar theme={theme} />
 
         <div
-          className="rounded-3 mt-3 mt-lg-4 p-3 p-lg-4 flex-grow-1"
+          className="page-body rounded-3 mt-3 mt-lg-4 p-3 p-lg-4"
           style={{
-            overflowY: "auto",
-            minHeight: 0,
             background: isDark ? "#1f2937" : "#ffffff",
             color: isDark ? "#f9fafb" : "#111827",
             boxShadow: isDark ? "0 2px 10px rgba(15,23,42,.5)" : "0 2px 10px rgba(0,0,0,.05)",

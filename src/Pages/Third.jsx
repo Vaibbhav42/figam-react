@@ -62,13 +62,13 @@ const Third = ({ theme, onThemeChange }) => {
     ];
 
     return (
-        <div className="d-flex flex-column flex-lg-row" style={{ background: pageBg, color: textColor, height: "100vh", overflow: "hidden" }}>
+        <div className="page-shell" style={{ background: pageBg, color: textColor }}>
             <Sidebar theme={theme} onThemeChange={onThemeChange} />
 
-            <div className="flex-grow-1 p-3 p-lg-4 d-flex flex-column" style={{ height: "100vh", overflow: "hidden" }}>
+            <div className="page-content">
                 <Navbar theme={theme} />
 
-                <div className="rounded-3 shadow-sm mt-3 mt-lg-4 p-3 p-lg-4 flex-grow-1" style={{ background: cardBg, border: `1px solid ${borderColor}`, overflowY: "auto", minHeight: 0 }}>
+                <div className="page-body rounded-3 shadow-sm mt-3 mt-lg-4 p-3 p-lg-4" style={{ background: cardBg, border: `1px solid ${borderColor}` }}>
                     <div className="border rounded p-3 mb-4">
                         <div className="row text-center g-3">
                             <div className="col-12 col-lg-3">
